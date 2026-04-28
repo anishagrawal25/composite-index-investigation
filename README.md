@@ -130,6 +130,10 @@ A query filtering on multiple columns was slow despite having an index.
 
 ## Query Used
 
+## Update
+
+This project demonstrates how incorrect index ordering affects query performance and how fixing it improves efficiency.
+
 ```sql
 SELECT *
 FROM orders

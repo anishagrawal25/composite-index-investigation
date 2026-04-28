@@ -104,7 +104,9 @@ Execution time dropped drastically.
 - Faster query execution
 - Reduced data scanning
 
----
+## Final Optimization Summary
+
+## The corrected composite index (customer_id, status) ensures that PostgreSQL can efficiently filter records using the left-most prefix rule. This significantly improves query performance compared to the incorrect index ordering.
 
 ## Final Conclusion
 
